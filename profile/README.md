@@ -1,31 +1,32 @@
 <h1 align="center">
-  <img src="https://itlabs.top/favicon.ico" width="32" height="32" alt="ITLabs">
+  <img src="https://itlabs-soft.ru/favicon.ico" width="32" height="32" alt="ITLabs">
   ITLabs — Лаборатория Информационных Технологий
 </h1>
 
 <p align="center">
-  <strong>Ведущий российский разработчик программного обеспечения</strong><br>
+  <strong>Российский разработчик программного обеспечения</strong><br>
   Интерактивные решения • Веб-разработка • AR/VR • Мобильные приложения
 </p>
 
 <p align="center">
-  <a href="https://itlabs.top">Сайт</a> •
-  <a href="https://itlabs.top/projects">Проекты</a> •
-  <a href="https://itlabs.top/contacts">Контакты</a> •
-  <a href="https://hh.ru/employer/3499705">Вакансии</a>
+  <a href="https://itlabs-soft.ru">Сайт</a> •
+  <a href="https://itlabs-soft.ru/products">Продукты</a> •
+  <a href="https://itlabs-soft.ru/cases">Проекты</a> •
+  <a href="https://itlabs-soft.ru/44-fz">Госзакупки 44-ФЗ</a> •
+  <a href="https://itlabs-soft.ru/contacts">Контакты</a>
 </p>
 
 ---
 
 ## О компании
 
-**ITLabs** работает на рынке с 2016 года. Мы создаём программное обеспечение для интерактивного оборудования, веб-сайты, мобильные приложения и AR/VR решения.
+**ITLabs** создаёт программное обеспечение для интерактивного оборудования, веб-сайты, мобильные приложения и AR/VR-решения. Берём проект целиком: подбираем и поставляем технику, пишем ПО под задачу, готовим контент, монтируем и сопровождаем. База в Ижевске, работаем по всей России.
 
 <table>
   <tr>
-    <td align="center"><strong>250+</strong><br>выполненных проектов</td>
-    <td align="center"><strong>7+</strong><br>лет на рынке</td>
-    <td align="center"><strong>93%</strong><br>клиентов рекомендуют нас</td>
+    <td align="center"><strong>9+</strong><br>лет на рынке</td>
+    <td align="center"><strong>1000+</strong><br>терминалов и инсталляций</td>
+    <td align="center"><strong>55+</strong><br>регионов присутствия</td>
   </tr>
 </table>
 
@@ -42,10 +43,10 @@
 
 ## Готовые решения
 
-- **Навигация ITLabs** — интерактивные карты с точками интереса и построением маршрутов
-- **Электронная очередь** — система управления очередью с терминалами самообслуживания
-- **Интерактивное расписание** — для школ, университетов, бизнес-центров
-- **Книга памяти** — цифровые мемориальные комплексы
+- **[Интерактивная навигация](https://itlabs-soft.ru/products)** — карты с точками интереса и построением маршрутов
+- **[Электронная очередь](https://itlabs-soft.ru/products)** — управление очередью с терминалами самообслуживания
+- **[Интерактивное расписание](https://itlabs-soft.ru/products)** — для школ, университетов, бизнес-центров
+- **[Книга памяти](https://itlabs-soft.ru/products)** — цифровые мемориальные комплексы
 
 ## Технологии
 
@@ -75,35 +76,32 @@
 ## Наши клиенты
 
 <p align="center">
-  Alrosa • VK • Газпром • Роснефть • Ингосстрах • Home Credit Bank<br>
+  АЛРОСА • VK • Газпром • Роснефть • Ингосстрах • Home Credit Bank<br>
   Ferrero Rocher • Детский Мир • Ingrad • ТРЦ Европейский • Остров Мечты
 </p>
 
 ## Контакты
 
-- **Сайт:** [itlabs.top](https://itlabs.top)
+- **Сайт:** [itlabs-soft.ru](https://itlabs-soft.ru)
+- **Телефон:** +7 951 192-94-02
 - **Email:** info@itlabs.top
-- **Адрес:** Ижевск, ул. Холмогорова, 85
+- **Telegram:** [@itlabs_sale](https://t.me/itlabs_sale) — отдел продаж
+- **Офис:** Ижевск, ул. Максима Горького, 241 (Пн–Пт, 9:00–18:00)
+
+Мы в соцсетях: [Telegram](https://t.me/ITLabs_top) • [ВКонтакте](https://vk.com/itlabs_top) • [YouTube](https://youtube.com/@itlabs-top) • [Дзен](https://dzen.ru/itlabs)
 
 ---
 
 ## Хотите работать с нами?
 
 ### Для заказчиков
-Оставьте заявку на сайте [itlabs.top](https://itlabs.top) или напишите в [telegram](https://t.me/itlabs_sale)
+Оставьте заявку на сайте [itlabs-soft.ru](https://itlabs-soft.ru/contacts) или напишите в [Telegram](https://t.me/itlabs_sale)
 
 ### Для соискателей
-Мы всегда ищем талантливых специалистов! Отправьте резюме на **hr@itlabs.top** или посмотрите [вакансии на HeadHunter](https://izhevsk.hh.ru/employer/5234433)
-
-**Кого мы ищем:**
-- Backend-разработчики (Python, PHP)
-- Frontend-разработчики (Vue.js, React)
-- C# разработчики (Unity, .NET)
-- QA-инженеры
-- UI/UX дизайнеры
+Открытых вакансий сейчас нет. Резюме можно прислать на **hr@itlabs.top** — рассмотрим, когда появится позиция. Новые вакансии публикуем на [странице компании на HeadHunter](https://izhevsk.hh.ru/employer/5234433).
 
 ---
 
 <p align="center">
-  <sub>© 2016–2026 ITLabs — Лаборатория Информационных Технологий</sub>
+  <sub>© 2026 ITLabs — «Лаборатория информационных технологий»</sub>
 </p>
