@@ -5,7 +5,7 @@
 
 <p align="center">
   <strong>Российский разработчик программного обеспечения</strong><br>
-  Интерактивные решения • Веб-разработка • AR/VR • Мобильные приложения
+  ПО для интерактивных киосков и терминалов • Навигация • Веб-разработка • Мобильные приложения • AR/VR
 </p>
 
 <p align="center">
@@ -24,9 +24,10 @@
 
 <table>
   <tr>
-    <td align="center"><strong>9+</strong><br>лет на рынке</td>
+    <td align="center"><strong>10</strong><br>лет на рынке, с 2016</td>
     <td align="center"><strong>1000+</strong><br>терминалов и инсталляций</td>
     <td align="center"><strong>55+</strong><br>регионов присутствия</td>
+    <td align="center"><strong>3 года</strong><br>гарантия на ПО</td>
   </tr>
 </table>
 
